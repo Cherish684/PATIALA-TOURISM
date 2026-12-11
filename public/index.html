@@ -1,0 +1,1394 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
+  <title>Patiala Tourism – Royal City of Punjab | Travel Guide 2026</title>
+  <meta name="description" content="Explore Patiala, the Royal City of Punjab. Find places to visit, local food, hotels, weather, festivals, transport and more in this complete travel guide." />
+  <meta name="keywords" content="Patiala tourism, visit Patiala, Patiala travel guide, Punjab tourism, Qila Mubarak, Sheesh Mahal, Patiala hotels, Patiala food" />
+  <meta name="author" content="Patiala Tourism Guide" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://patialatourism.in/" />
+
+  <!-- Open Graph (WhatsApp / Facebook / Twitter preview) -->
+  <meta property="og:title" content="Patiala Tourism – Royal City of Punjab" />
+  <meta property="og:description" content="Your complete travel guide to Patiala – places, food, hotels, weather, festivals and more!" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://patialatourism.in/" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200" />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Patiala Tourism – Royal City of Punjab" />
+  <meta name="twitter:description" content="Your complete travel guide to Patiala, Punjab." />
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200" />
+
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TouristDestination",
+    "name": "Patiala",
+    "description": "Patiala is a historic royal city in Punjab, India, known for its palaces, forts, Sikh heritage, and vibrant culture.",
+    "url": "https://patialatourism.in/",
+    "touristType": ["Cultural Tourism", "Heritage Tourism", "Religious Tourism"]
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Mukta:wght@400;600;700&family=Dancing+Script:wght@700&family=Hind:wght@400;600&family=Gurmukhi+MN&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+<script>
+/* Safe image fallback: if a photo fails to load, show a clean placeholder with its name instead of a broken icon */
+(function(){
+  function ph(img){
+    if (img.dataset.fb || img.hasAttribute('onerror')) return;
+    img.dataset.fb = '1';
+    var t = (img.alt || 'Patiala').replace(/[<>&"]/g, '');
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a1f1f"/><stop offset="1" stop-color="#c9971c"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/><text x="400" y="290" font-family="Georgia,serif" font-size="42" fill="#fff" text-anchor="middle">' + t + '</text><text x="400" y="345" font-family="Arial,sans-serif" font-size="24" fill="#ffe9b0" text-anchor="middle">Photo coming soon</text></svg>';
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
+  document.addEventListener('error', function(e){ if (e.target && e.target.tagName === 'IMG') ph(e.target); }, true);
+  window.addEventListener('load', function(){ document.querySelectorAll('img').forEach(function(i){ if (i.complete && i.naturalWidth === 0 && i.getAttribute('src')) ph(i); }); });
+})();
+</script>
+</head>
+<body>
+
+  <!-- ===== PROGRESS BAR (top) ===== -->
+  <div id="progressBarTop" role="progressbar" aria-label="Page reading progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+
+  <!-- ===== PROGRESS SIDEBAR (side) ===== -->
+  <div id="progressSidebar" aria-hidden="true">
+    <div id="progressSidebarFill"></div>
+    <span id="progressPct">0%</span>
+  </div>
+
+  <!-- ===== BACK TO TOP ===== -->
+  <button id="backToTop" aria-label="Back to top" title="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== TOAST CONTAINER ===== -->
+  <div id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader" role="status" aria-label="Loading Patiala Tourism website">
+    <div class="loader-inner">
+    </div>
+  </div>
+
+  <!-- ===== FLOATING TOOLS (no navbar) ===== -->
+  <div id="topTools" aria-label="Site tools">
+    <div class="nav-search-wrap" id="navSearchWrap">
+      <input type="search" id="globalSearch" placeholder="Search sections..." aria-label="Search sections" autocomplete="off" />
+      <button id="searchToggle" aria-label="Toggle search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <div id="searchResults" role="listbox" aria-label="Search results"></div>
+    </div>
+    <div class="lang-toggle" role="group" aria-label="Language selector">
+      <button class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+      <button class="lang-btn" data-lang="hi" aria-pressed="false">हि</button>
+      <button class="lang-btn" data-lang="pa" aria-pressed="false">ਪੰ</button>
+    </div>
+    <div id="sessionTimer" title="Time spent on this website" aria-label="Session time"><i class="fa-solid fa-stopwatch"></i> <span id="sessionTime">00:00</span></div>
+    <button id="darkToggle" aria-label="Toggle dark mode" title="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <header id="hero" role="banner">
+
+    <!-- Background Video -->
+    <div class="hero-video-wrap" aria-hidden="true">
+      <video id="heroBgVideo" autoplay playsinline preload="auto"
+             aria-hidden="true">
+        <source src="hero-video.mp4" type="video/mp4" />
+      </video>
+      <!-- Shown after the video finishes playing -->
+      <img id="heroEndImage" class="hero-end-image" src="hero-end.png" alt="" aria-hidden="true" />
+      <div class="hero-video-overlay"></div>
+    </div>
+
+    <!-- Custom Play/Pause Button -->
+    <!-- Sound Toggle -->
+    <button id="videoSoundBtn" aria-label="Unmute video" title="Mute / Unmute">
+      <i class="fa-solid fa-volume-xmark" id="videoSoundIcon"></i>
+    </button>
+    <!-- Play/Pause -->
+    <button id="videoToggleBtn" class="video-ctrl-btn" aria-label="Pause background video" title="Play / Pause">
+      <i class="fa-solid fa-pause" id="videoToggleIcon"></i>
+    </button>
+
+    <div class="hero-bg-pattern" aria-hidden="true"></div>
+
+    <div class="hero-content hero-content-top">
+      <p class="hero-tagline" id="heroDynamicTagline" data-i18n="hero_welcome">The Royal City of Punjab</p>
+      <h1 class="hero-title"><span data-i18n="hero_discover">Discover</span> <br /><span class="hero-city">Patiala</span></h1>
+      <p class="hero-sub" id="heroDynamicSub" data-i18n="hero_sub">The Royal City of Punjab — Where Heritage Meets Heart</p>
+      <div class="hero-btn-row">
+        <a href="#dashboard" class="hero-btn" id="exploreNowBtn">
+          <span data-i18n="hero_btn">Begin the Journey</span>
+          <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+        </a>
+        <button class="hero-btn hero-btn-outline" id="openModalBtn" type="button">
+          <i class="fa-solid fa-info-circle" aria-hidden="true"></i>
+          <span>About Patiala</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator" aria-hidden="true"><span></span></div>
+  </header>
+
+  <!-- ===== MODAL ===== -->
+  <div id="aboutModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-icon">🏯</div>
+      <h2 id="modalTitle">About Patiala</h2>
+      <p>Patiala, founded in <strong>1763 by Baba Ala Singh</strong>, is the royal heart of Punjab. Known for its majestic forts, vibrant Sikh culture, and the legendary <em>Patiala peg</em>, this city blends heritage with a warm, living tradition.</p>
+      <ul class="modal-list">
+        <li><i class="fa-solid fa-location-dot"></i> Located in the southern region of Punjab, India</li>
+        <li><i class="fa-solid fa-users"></i> Population: ~4.5 lakh (city proper)</li>
+        <li><i class="fa-solid fa-landmark"></i> Home to Qila Mubarak, Sheesh Mahal & more</li>
+        <li><i class="fa-solid fa-utensils"></i> Famous for Patiala peg, Sarsoon da Saag, and sweets</li>
+        <li><i class="fa-solid fa-calendar"></i> Best time to visit: October – March</li>
+      </ul>
+      <a href="#dashboard" class="btn-primary modal-cta" id="modalExploreBtn">
+        <i class="fa-solid fa-map-location-dot"></i> Explore the Guide
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== DASHBOARD ===== -->
+  <main id="dashboard" class="dashboard">
+    <div class="dash-head"><h2>Explore Patiala</h2><p>Pick a topic to get started</p></div>
+    <div class="dash-news" id="dashNews" aria-live="polite"></div>
+    <div class="tile-grid" id="tileGrid"></div>
+  </main>
+  <div class="group-view" id="groupView">
+    <div class="group-bar"><button class="btn-ghost" id="backDash"><i class="fa-solid fa-arrow-left"></i> Dashboard</button><h2 id="groupTitle"></h2></div>
+    <div class="group-tabs" id="groupTabs" role="tablist"></div>
+  </div>
+
+  <!-- ===== 00. HISTORY & PERSONALITIES (merged) ===== -->
+  <section id="history" class="section" aria-labelledby="history-heading">
+    <div class="section-header">
+      <h2 id="history-heading" data-i18n="history_title">History of Patiala</h2>
+      <p data-i18n="history_sub">A legacy carved in gold and courage</p>
+    </div>
+
+    <!-- 00-A: Overview -->
+    <div class="history-grid" style="margin-bottom:4rem;">
+      <div class="history-text">
+        <p>Patiala, founded in <strong>1763 by Baba Ala Singh</strong>, is one of the most historically significant cities of Punjab, India. Born from the Phulkian dynasty, Patiala grew into a powerful princely state known for its bravery, culture, and splendour.</p>
+        <p>The city's rulers were known for their grand palaces, close ties with the British Crown, and passionate patronage of music, sports, and arts. The iconic <em>Patiala peg</em> and the <em>Patiala salwar</em> both trace their roots here.</p>
+        <p>After Indian Independence in 1947, Patiala became part of PEPSU, and later merged with Punjab state in 1956. Today it proudly stands as a cultural hub of the state.</p>
+      </div>
+      <div class="history-image">
+        <img src="images/qila-mubarak.jpg"
+             alt="Qila Mubarak — The Blessed Fort of Patiala"
+             loading="lazy" />
+        <span class="img-caption">Qila Mubarak — The Blessed Fort of Patiala</span>
+      </div>
+    </div>
+
+    <!-- 00-B: Animated Timeline (moved from Section 25) -->
+    <div class="sub-section-header">
+      <h3>📜 Animated History Timeline</h3>
+      <p>Journey through 260 years of Patiala's magnificent story</p>
+    </div>
+    <div class="timeline-wrap" id="timelineWrap">
+      <div class="timeline-line"></div>
+      <div class="timeline-event left" data-year="1763"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1763</div><div class="tl-emoji">🏯</div><h3>Founding of Patiala</h3><p>Baba Ala Singh of the Phulkian dynasty establishes Patiala as a princely state, laying the foundation of the Qila Mubarak fort and the city.</p></div></div>
+      <div class="timeline-event right" data-year="1781"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1781</div><div class="tl-emoji">👑</div><h3>Amar Singh's Reign</h3><p>Amar Singh expands the kingdom, adds new territories, and begins construction of major palaces that define Patiala's royal architectural legacy.</p></div></div>
+      <div class="timeline-event left" data-year="1810"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1810</div><div class="tl-emoji">🤝</div><h3>Treaty with British Crown</h3><p>Patiala signs the Treaty of Amritsar with the British East India Company — a strategic alliance that protects the kingdom and boosts its prosperity.</p></div></div>
+      <div class="timeline-event right" data-year="1847"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1847</div><div class="tl-emoji">🏛️</div><h3>Sheesh Mahal Built</h3><p>The stunning Palace of Mirrors is constructed — a masterpiece of Punjabi architecture featuring intricate mirror work, frescoes, and royal courtyards.</p></div></div>
+      <div class="timeline-event left" data-year="1891"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1891</div><div class="tl-emoji">🏏</div><h3>Cricket Comes to Patiala</h3><p>Maharaja Rajinder Singh introduces cricket to Patiala, making it one of the first princely states to embrace the sport. The royals become legendary patrons of cricket.</p></div></div>
+      <div class="timeline-event right" data-year="1900"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1900s</div><div class="tl-emoji">💎</div><h3>Golden Era of Bhupinder Singh</h3><p>Maharaja Bhupinder Singh commissions the Patiala Necklace from Cartier, hosts grand polo tournaments, and transforms Patiala into a legendary royal city.</p></div></div>
+      <div class="timeline-event left" data-year="1907"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1907</div><div class="tl-emoji">🚂</div><h3>World's First Monorail</h3><p>The Patiala State Monorail Trainways (PSMT) is inaugurated — one of the earliest monorail systems in the world, connecting Patiala to surrounding areas.</p></div></div>
+      <div class="timeline-event right" data-year="1947"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1947</div><div class="tl-emoji">🇮🇳</div><h3>Indian Independence</h3><p>India gains independence. Patiala becomes part of PEPSU (Patiala and East Punjab States Union), with Maharaja Yadavindra Singh as its Rajpramukh (Governor).</p></div></div>
+      <div class="timeline-event left" data-year="1956"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1956</div><div class="tl-emoji">🗺️</div><h3>Merger with Punjab State</h3><p>PEPSU merges with Punjab State. Patiala becomes a major city of the newly reorganised Punjab, retaining its cultural and administrative importance.</p></div></div>
+      <div class="timeline-event right" data-year="1961"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">1961</div><div class="tl-emoji">🏋️</div><h3>NIS Patiala Founded</h3><p>The National Institute of Sports is established in Moti Bagh Palace — Asia's largest sports complex. It becomes the training ground for India's Olympic champions.</p></div></div>
+      <div class="timeline-event left" data-year="2000"><div class="tl-dot"></div><div class="tl-card"><div class="tl-year-badge">2000</div><div class="tl-emoji">🥇</div><h3>Olympic Glory</h3><p>Karnam Malleswari, trained at NIS Patiala, wins India's first Olympic medal by a woman at Sydney 2000 — putting Patiala's sporting legacy on the world map.</p></div></div>
+      <div class="timeline-event right" data-year="2026"><div class="tl-dot tl-dot-current"></div><div class="tl-card tl-card-current"><div class="tl-year-badge">2026</div><div class="tl-emoji">✨</div><h3>Patiala Today</h3><p>A thriving modern city that proudly wears its royal heritage. UNESCO-recognized crafts, world-class sports, and vibrant festivals make Patiala one of Punjab's finest destinations.</p></div></div>
+    </div>
+
+    <!-- 00-C: Famous Personalities (merged from Section 11) -->
+    <div class="sub-section-header" style="margin-top:4rem;">
+      <h3 data-i18n="people_title">👑 Famous Personalities</h3>
+      <p data-i18n="people_sub">Icons who made Patiala proud on the world stage</p>
+    </div>
+    <div class="personalities-grid">
+      <div class="person-card"><div class="person-avatar">👑</div><h3>Maharaja Bhupinder Singh</h3><span class="person-role">Maharaja of Patiala (1900–1938)</span><p>One of the most flamboyant rulers of British India — a cricketer, polo champion, and patron of arts who put Patiala on the world map.</p></div>
+      <div class="person-card"><div class="person-avatar">🎤</div><h3>Surinder Kaur</h3><span class="person-role">Legendary Punjabi Singer</span><p>Known as the "Nightingale of Punjab", she was a beloved folk and classical singer who brought Punjabi music global recognition.</p></div>
+      <div class="person-card"><div class="person-avatar">🏊</div><h3>Milkha Singh</h3><span class="person-role">The Flying Sikh — Olympic Athlete</span><p>The legendary sprinter who trained at Patiala's National Institute of Sports. His story inspired generations of Indian athletes.</p></div>
+      <div class="person-card"><div class="person-avatar">🎵</div><h3>Bade Ghulam Ali Khan</h3><span class="person-role">Classical Music Legend</span><p>One of the greatest Hindustani classical vocalists from the Patiala Gharana, a musical tradition that bears the city's name.</p></div>
+      <div class="person-card"><div class="person-avatar">🏋️</div><h3>Karnam Malleswari</h3><span class="person-role">Olympic Weightlifting Medallist</span><p>Trained at NIS Patiala and became India's first woman to win an Olympic medal in weightlifting at Sydney 2000.</p></div>
+      <div class="person-card"><div class="person-avatar">⚽</div><h3>Pargat Singh</h3><span class="person-role">Hockey Legend & Politician</span><p>Former Indian hockey team captain who won two Asian Games gold medals. A proud son of Punjab who played at Patiala.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== 1. PLACES TO VISIT ===== -->
+  <section id="places" class="section section-alt" aria-labelledby="places-heading">
+    <div class="section-header">
+      <h2 id="places-heading">Places &amp; Map</h2>
+      <p>Explore the jewels of the royal city — and find them on the map</p>
+    </div>
+    <div class="places-grid">
+      <div class="place-card">
+        <div class="place-img-wrap">
+          <img src="images/qila-mubarak.jpg" alt="Qila Mubarak fort Patiala" loading="lazy" />
+          <span class="place-badge">Heritage</span>
+        </div>
+        <div class="place-info">
+          <h3>Qila Mubarak</h3>
+          <p>The iconic Blessed Fort at the heart of Patiala — a magnificent complex of palaces, temples, and Sikh gurudwaras built in the 18th century.</p>
+          <div class="place-meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> City Centre, Patiala</div>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-img-wrap">
+          <img src="images/bahadurgarh-fort.jpg" alt="Bahadurgarh Fort Patiala" loading="lazy" />
+          <span class="place-badge">Fort</span>
+        </div>
+        <div class="place-info">
+          <h3>Bahadurgarh Fort</h3>
+          <p>A historic fort once used as a summer retreat by the Patiala royal family. Known for its serene surroundings and architectural grandeur.</p>
+          <div class="place-meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Patiala–Sangrur Road</div>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-img-wrap">
+          <img src="images/sheesh-mahal.jpg" alt="Sheesh Mahal Palace of Mirrors Patiala" loading="lazy" />
+          <span class="place-badge">Palace</span>
+        </div>
+        <div class="place-info">
+          <h3>Sheesh Mahal</h3>
+          <p>The Palace of Mirrors — a stunning royal residence now converted into a museum with an exquisite collection of arms, paintings, and royal artifacts.</p>
+          <div class="place-meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Patiala</div>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-img-wrap">
+          <img src="images/moti-bagh.jpg" alt="Moti Bagh Palace Patiala" loading="lazy" />
+          <span class="place-badge">Palace</span>
+        </div>
+        <div class="place-info">
+          <h3>Moti Bagh Palace</h3>
+          <p>A sprawling 19th-century palace complex housing the National Institute of Sports. Its lush gardens and colonial architecture are breathtaking.</p>
+          <div class="place-meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Patiala</div>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-img-wrap">
+          <img src="images/dukh-niwaran-sahib.jpg" alt="Gurudwara Dukh Niwaran Sahib Patiala" loading="lazy" />
+          <span class="place-badge">Spiritual</span>
+        </div>
+        <div class="place-info">
+          <h3>Gurudwara Dukh Niwaran Sahib</h3>
+          <p>One of the most sacred Sikh shrines in Punjab. Pilgrims visit from across the country for blessings and peace.</p>
+          <div class="place-meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Lehal, Patiala</div>
+        </div>
+      </div>
+      <div class="place-card">
+        <div class="place-img-wrap">
+          <img src="images/kali-mata-mandir.jpg" alt="Kali Mata Mandir Patiala" loading="lazy" />
+          <span class="place-badge">Spiritual</span>
+        </div>
+        <div class="place-info">
+          <h3>Kali Mata Mandir</h3>
+          <p>An ancient temple dedicated to Goddess Kali, located within the Qila Mubarak complex. Revered by devotees and tourists alike.</p>
+          <div class="place-meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Qila Mubarak Complex</div>
+        </div>
+      </div>
+    </div>
+      <div id="map" class="map-block">
+      <div class="sub-section-header"><h3>🗺️ Places on the Map</h3><p>Tap "Show on map" on any card above, or filter by category</p></div>
+    <div class="map-controls" role="group" aria-label="Map category filter">
+      <button class="map-filter-btn active" data-filter="all">All</button>
+      <button class="map-filter-btn" data-filter="heritage">Heritage</button>
+      <button class="map-filter-btn" data-filter="spiritual">Spiritual</button>
+      <button class="map-filter-btn" data-filter="food">Food</button>
+      <button class="map-filter-btn" data-filter="stay">Stay</button>
+    </div>
+    <div id="leaflet-map" aria-label="Interactive map of Patiala"></div>
+    <div class="map-osm-link" style="text-align:center;margin-top:1rem;">
+      <a href="https://www.openstreetmap.org/#map=14/30.3398/76.3869" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+        <i class="fa-solid fa-external-link-alt"></i> View full map on OpenStreetMap
+      </a>
+      &nbsp;
+      <a href="https://maps.google.com/?q=Patiala,Punjab,India" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+        <i class="fa-brands fa-google"></i> Open in Google Maps
+      </a>
+    </div>
+  </div>
+  </section>
+
+  <!-- ===== 2. PHOTO GALLERY ===== -->
+  <section id="gallery" class="section" aria-labelledby="gallery-heading">
+    <div class="section-header">
+      <h2 id="gallery-heading" data-i18n="gallery_title">Photo Gallery</h2>
+      <p data-i18n="gallery_sub">Visual journey through Patiala's beauty — tap to enlarge, swipe to browse</p>
+    </div>
+    <div class="gallery-filters" role="group" aria-label="Gallery filters">
+      <button class="gallery-filter active" data-filter="all">All</button>
+      <button class="gallery-filter" data-filter="heritage">Heritage</button>
+      <button class="gallery-filter" data-filter="spiritual">Spiritual</button>
+      <button class="gallery-filter" data-filter="culture">Culture</button>
+      <button class="gallery-filter" data-filter="food">Food</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid" role="list" aria-label="Photo gallery">
+      <div class="gallery-item" data-category="heritage" data-src="images/qila-mubarak.jpg" data-caption="Qila Mubarak — The Blessed Fort" role="listitem">
+        <img src="images/qila-mubarak.jpg" alt="Qila Mubarak fort" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Qila Mubarak</span></div>
+      </div>
+      <div class="gallery-item" data-category="heritage" data-src="images/sheesh-mahal.jpg" data-caption="Sheesh Mahal — Palace of Mirrors" role="listitem">
+        <img src="images/sheesh-mahal.jpg" alt="Sheesh Mahal palace" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Sheesh Mahal</span></div>
+      </div>
+      <div class="gallery-item" data-category="heritage" data-src="images/moti-bagh.jpg" data-caption="Moti Bagh Palace" role="listitem">
+        <img src="images/moti-bagh.jpg" alt="Moti Bagh Palace" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Moti Bagh Palace</span></div>
+      </div>
+      <div class="gallery-item" data-category="spiritual" data-src="images/dukh-niwaran-sahib.jpg" data-caption="Gurudwara Dukh Niwaran Sahib" role="listitem">
+        <img src="images/dukh-niwaran-sahib.jpg" alt="Gurudwara Dukh Niwaran Sahib" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Dukh Niwaran Sahib</span></div>
+      </div>
+      <div class="gallery-item" data-category="culture" data-src="images/phulkari.jpg" data-caption="Phulkari — The art of Punjab" role="listitem">
+        <img src="images/phulkari.jpg" alt="Phulkari embroidery Punjab" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Phulkari Art</span></div>
+      </div>
+      <div class="gallery-item" data-category="culture" data-src="images/bhangra.jpg" data-caption="Bhangra — The dance of Punjab" role="listitem">
+        <img src="images/bhangra.jpg" alt="Bhangra dance Punjab" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Bhangra Dance</span></div>
+      </div>
+      <div class="gallery-item" data-category="food" data-src="images/lassi.jpg" data-caption="Lassi — Patiala's Pride" role="listitem">
+        <img src="images/lassi.jpg" alt="Lassi drink Punjab" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Famous Patiala Lassi</span></div>
+      </div>
+      <div class="gallery-item" data-category="food" data-src="images/thali.jpg" data-caption="Punjabi Thali — A feast!" role="listitem">
+        <img src="images/thali.jpg" alt="Punjabi thali food" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Punjabi Thali</span></div>
+      </div>
+      <div class="gallery-item" data-category="heritage" data-src="images/bahadurgarh-fort.jpg" data-caption="Bahadurgarh Fort" role="listitem">
+        <img src="images/bahadurgarh-fort.jpg" alt="Bahadurgarh Fort Patiala" loading="lazy" />
+        <div class="gallery-overlay"><i class="fa-solid fa-expand" aria-hidden="true"></i><span>Bahadurgarh Fort</span></div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" style="display:none;">
+      <button id="lightboxClose" aria-label="Close lightbox"><i class="fa-solid fa-xmark"></i></button>
+      <button id="lightboxPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+      <button id="lightboxNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+      <div id="lightboxContent">
+        <img id="lightboxImg" src="" alt="" />
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <!-- 02-B: Community Photos (merged from Section 31) -->
+    <div class="sub-section-header" style="margin-top:3rem;">
+      <h3>📸 Share Your Patiala Moments</h3>
+      <p>Upload your photos from Patiala and inspire other travellers!</p>
+    </div>
+    <div class="upload-wrap">
+      <div class="upload-form card">
+        <h3><i class="fa-solid fa-cloud-arrow-up"></i> Upload Your Photo</h3>
+        <div class="upload-drop-zone" id="dropZone">
+          <input type="file" id="photoInput" accept="image/*" multiple aria-label="Select photos to upload" style="display:none;" />
+          <div class="drop-content" id="dropContent">
+            <i class="fa-solid fa-images"></i>
+            <p>Drag & drop photos here or <button class="btn-link-inline" onclick="document.getElementById('photoInput').click()">browse files</button></p>
+            <span>JPG, PNG, WEBP — Max 5MB per photo</span>
+          </div>
+          <div class="drop-preview" id="dropPreview" style="display:none;"></div>
+        </div>
+        <div class="upload-meta" id="uploadMeta" style="display:none;">
+          <input type="text" id="uploaderName" placeholder="Your name (e.g. Rahul from Delhi)" aria-label="Your name" />
+          <input type="text" id="uploaderCaption" placeholder="Caption (e.g. Sunset at Qila Mubarak)" aria-label="Photo caption" />
+          <select id="uploaderCategory" aria-label="Photo category">
+            <option value="heritage">🏯 Heritage & Forts</option>
+            <option value="food">🍛 Food & Drinks</option>
+            <option value="culture">🎨 Culture & Art</option>
+            <option value="nature">🌿 Nature & Gardens</option>
+            <option value="people">👥 People & Life</option>
+            <option value="festival">🎉 Festivals</option>
+          </select>
+          <button class="btn-primary" id="submitPhotoBtn"><i class="fa-solid fa-paper-plane"></i> Share Photo</button>
+        </div>
+      </div>
+      <div class="community-gallery">
+        <h3 class="sub-heading">📷 Community Gallery</h3>
+        <div class="upload-filter-row">
+          <button class="upload-filter active" data-ufilter="all">All</button>
+          <button class="upload-filter" data-ufilter="heritage">Heritage</button>
+          <button class="upload-filter" data-ufilter="food">Food</button>
+          <button class="upload-filter" data-ufilter="culture">Culture</button>
+          <button class="upload-filter" data-ufilter="nature">Nature</button>
+          <button class="upload-filter" data-ufilter="festival">Festival</button>
+        </div>
+        <div class="community-grid" id="communityGrid"></div>
+        <div class="no-uploads" id="noUploads"><i class="fa-solid fa-camera"></i><p>No community photos yet. Be the first to share!</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. MAP ===== -->
+  
+
+  <!-- ===== 4. WEATHER ===== -->
+  <section id="weather" class="section" aria-labelledby="weather-heading">
+    <div class="section-header">
+      <h2 id="weather-heading" data-i18n="weather_title">Patiala Weather</h2>
+      <p>Live hourly &amp; 7-day forecast — plan your visit wisely</p>
+    </div>
+    <div id="weather-container">
+      <div class="weather-now" id="weatherNow">
+        <div class="weather-loading"><i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i> Loading weather...</div>
+      </div>
+      <div class="weather-forecast" id="weatherForecast" aria-label="7-day weather forecast"></div>
+      <div class="hourly-wrap"><h3 id="hourlyTitle">Hour by hour</h3><div class="hourly-scroll" id="weatherHourly" aria-label="Hourly forecast"></div></div>
+    </div>
+  </section>
+
+  <!-- ===== 5. BUDGET TRACKER ===== -->
+  <section id="budget" class="section section-alt" aria-labelledby="budget-heading">
+    <div class="section-header">
+      <h2 id="budget-heading" data-i18n="budget_title">Budget Tracker</h2>
+      <p data-i18n="budget_sub">Plan your trip expenses smartly</p>
+    </div>
+    <div class="budget-wrap">
+      <div class="budget-setup card">
+        <h3><i class="fa-solid fa-sliders" aria-hidden="true"></i> Trip Setup</h3>
+        <div class="form-row"><label for="numDays">Number of Days</label><input type="number" id="numDays" min="1" max="30" value="3" aria-label="Number of days" /></div>
+        <div class="form-row"><label for="numPeople">Number of People</label><input type="number" id="numPeople" min="1" max="20" value="2" aria-label="Number of people" /></div>
+        <div class="form-row"><label for="totalBudget">Total Budget (₹)</label><input type="number" id="totalBudget" min="0" value="10000" aria-label="Total budget in rupees" /></div>
+        <button class="btn-primary" id="setupBudgetBtn"><i class="fa-solid fa-play" aria-hidden="true"></i> Start Tracking</button>
+      </div>
+      <div class="budget-tracker card" id="budgetTracker" style="display:none;">
+        <div class="budget-summary" id="budgetSummary"></div>
+        <div class="budget-add">
+          <h4>Add Expense</h4>
+          <div class="expense-form">
+            <input type="text" id="expenseDesc" placeholder="Description (e.g. Hotel, Food)" aria-label="Expense description" />
+            <input type="number" id="expenseAmt" placeholder="Amount (₹)" aria-label="Expense amount" />
+            <select id="expenseDay" aria-label="Day of expense"></select>
+            <select id="expenseCategory" aria-label="Expense category">
+              <option value="food">🍛 Food</option>
+              <option value="stay">🏨 Stay</option>
+              <option value="transport">🚌 Transport</option>
+              <option value="entry">🎟️ Entry Fees</option>
+              <option value="shopping">🛍️ Shopping</option>
+              <option value="other">📦 Other</option>
+            </select>
+            <button class="btn-primary" id="addExpenseBtn"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add</button>
+          </div>
+        </div>
+        <div class="export-btns">
+          <button class="btn-ghost" id="exportBudgetCSV"><i class="fa-solid fa-file-csv" aria-hidden="true"></i> Export CSV</button>
+          <button class="btn-ghost" id="exportBudgetPDF"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Export PDF</button>
+        </div>
+        <div class="expense-list" id="expenseList"></div>
+        <div class="budget-chart-wrap"><canvas id="budgetChart" aria-label="Budget breakdown chart"></canvas></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6. TO-DO LIST ===== -->
+  <section id="todo" class="section" aria-labelledby="todo-heading">
+    <div class="section-header">
+      <h2 id="todo-heading" data-i18n="todo_title">Trip To-Do List</h2>
+      <p data-i18n="todo_sub">Don't miss anything on your Patiala adventure</p>
+    </div>
+    <div class="todo-wrap card">
+      <div class="todo-input-row">
+        <input type="text" id="todoInput" placeholder="Add a task (e.g. Visit Qila Mubarak)..." aria-label="New task" />
+        <select id="todoPriority" aria-label="Task priority">
+          <option value="high">🔴 High</option>
+          <option value="medium">🟡 Medium</option>
+          <option value="low">🟢 Low</option>
+        </select>
+        <button class="btn-primary" id="addTodoBtn"><i class="fa-solid fa-plus" aria-hidden="true"></i> Add</button>
+      </div>
+      <div class="todo-filters" role="group" aria-label="Filter tasks">
+        <button class="todo-filter active" data-filter="all">All</button>
+        <button class="todo-filter" data-filter="active">Pending</button>
+        <button class="todo-filter" data-filter="done">Done</button>
+      </div>
+      <ul id="todoList" aria-label="Task list"></ul>
+      <div class="todo-footer">
+        <span id="todoCount" aria-live="polite">0 tasks remaining</span>
+        <div class="todo-footer-btns">
+          <button class="btn-ghost" id="exportTodoCSV"><i class="fa-solid fa-file-csv" aria-hidden="true"></i> Export</button>
+          <button class="btn-ghost" id="clearDoneTodo">Clear Done</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7. CHAT ===== -->
+  <section id="chat" class="section section-alt" aria-labelledby="chat-heading">
+    <div class="section-header">
+      <h2 id="chat-heading" data-i18n="chat_title">Travel Chat & Groups</h2>
+      <p data-i18n="chat_sub">Connect with fellow tourists visiting Patiala</p>
+    </div>
+    <div class="chat-wrap">
+      <div class="chat-auth card" id="chatAuth">
+        <h3><i class="fa-solid fa-user-circle" aria-hidden="true"></i> Join the Community</h3>
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="login" role="tab" aria-selected="true">Login</button>
+          <button class="tab-btn" data-tab="register" role="tab" aria-selected="false">Register</button>
+        </div>
+        <div id="loginTab" class="tab-content active" role="tabpanel">
+          <input type="email" id="loginEmail" placeholder="Email address" aria-label="Login email" />
+          <input type="password" id="loginPassword" placeholder="Password" aria-label="Login password" />
+          <button class="btn-primary" id="loginBtn"><i class="fa-solid fa-sign-in-alt" aria-hidden="true"></i> Login</button>
+        </div>
+        <div id="registerTab" class="tab-content" role="tabpanel">
+          <input type="text" id="regName" placeholder="Your name" aria-label="Your name" />
+          <input type="email" id="regEmail" placeholder="Email address" aria-label="Register email" />
+          <input type="password" id="regPassword" placeholder="Password (min 6 chars)" aria-label="Register password" />
+          <button class="btn-primary" id="registerBtn"><i class="fa-solid fa-user-plus" aria-hidden="true"></i> Register</button>
+        </div>
+        <div id="authMsg" class="auth-msg" role="alert"></div>
+      </div>
+      <div class="chat-panel" id="chatPanel" style="display:none;" role="main">
+        <div class="chat-sidebar">
+          <div class="chat-user-info" id="chatUserInfo"></div>
+          <div class="chat-rooms">
+            <div class="rooms-header">
+              <h4>Chat Rooms</h4>
+              <button class="btn-sm" id="createGroupBtn"><i class="fa-solid fa-plus" aria-hidden="true"></i> New Group</button>
+            </div>
+            <ul id="roomList" role="listbox">
+              <li class="room-item active" data-room="general" role="option"><i class="fa-solid fa-globe" aria-hidden="true"></i> General</li>
+              <li class="room-item" data-room="food" role="option"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Food Tips</li>
+              <li class="room-item" data-room="stay" role="option"><i class="fa-solid fa-hotel" aria-hidden="true"></i> Accommodation</li>
+              <li class="room-item" data-room="transport" role="option"><i class="fa-solid fa-bus" aria-hidden="true"></i> Transport</li>
+            </ul>
+            <div id="customRooms"></div>
+          </div>
+          <button class="btn-ghost" id="logoutBtn"><i class="fa-solid fa-sign-out-alt" aria-hidden="true"></i> Logout</button>
+        </div>
+        <div class="chat-main">
+          <div class="chat-header-bar" id="chatHeaderBar">
+            <strong id="currentRoomName"><i class="fa-solid fa-globe" aria-hidden="true"></i> General</strong>
+            <span id="onlineCount" class="online-badge">You are online</span>
+          </div>
+          <div class="messages-area" id="messagesArea" aria-live="polite" aria-label="Chat messages"></div>
+          <div class="chat-input-row">
+            <input type="text" id="chatInput" placeholder="Type a message..." aria-label="Type a chat message" />
+            <button class="btn-primary" id="sendMsgBtn" aria-label="Send message"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-overlay" id="createGroupModal" style="display:none;" role="dialog" aria-modal="true" aria-label="Create group">
+        <div class="modal card">
+          <h3>Create a New Group</h3>
+          <input type="text" id="groupName" placeholder="Group name" aria-label="Group name" />
+          <textarea id="groupEmails" placeholder="Invite members by email (one per line)" aria-label="Member emails"></textarea>
+          <div class="modal-actions">
+            <button class="btn-primary" id="confirmGroupBtn">Create Group</button>
+            <button class="btn-ghost" id="cancelGroupBtn">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="help-block">
+      <div class="sub-section-header"><h3>🤝 Patiala Community &amp; Help Pages</h3><p>Useful pages and groups for tourists and locals</p></div>
+      <div class="help-grid">
+        <div class="help-card"><h4>Official tourism</h4><p>Government sources for Patiala sights and events.</p><div class="help-links">
+          <a href="https://punjabtourism.punjab.gov.in/patiala.php" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Punjab Tourism – Patiala</a>
+          <a href="https://utsav.gov.in/view-event/patiala-heritage-craft-festival" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Heritage &amp; Craft Festival</a></div></div>
+        <div class="help-card"><h4>Tourist help &amp; guides</h4><p>Find Patiala travel pages and groups on Facebook.</p><div class="help-links">
+          <a href="https://www.google.com/search?q=Patiala+tourism+site:facebook.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Patiala tourism</a><a href="https://www.google.com/search?q=Patiala+tourist+guide+site:facebook.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Tourist guides</a><a href="https://www.google.com/search?q=Patiala+travel+site:facebook.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Travel groups</a></div></div>
+        <div class="help-card"><h4>Help &amp; volunteers</h4><p>Blood donors, lost &amp; found and community help.</p><div class="help-links">
+          <a href="https://www.google.com/search?q=Patiala+blood+donors+site:facebook.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Blood donors</a><a href="https://www.google.com/search?q=Patiala+help+site:facebook.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Help groups</a><a href="https://www.google.com/search?q=Patiala+lost+and+found+site:facebook.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Lost &amp; found</a><a href="https://www.google.com/search?q=Patiala+volunteers+NGO+site:facebook.com" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Volunteers / NGOs</a></div></div>
+        <div class="help-card"><h4>Instagram</h4><p>Photos, reels and local tips from Patiala.</p><div class="help-links">
+          <a href="https://www.instagram.com/explore/tags/patiala/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> #patiala</a><a href="https://www.instagram.com/explore/tags/patialatourism/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> #patialatourism</a><a href="https://www.instagram.com/explore/tags/patialaheritage/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> #patialaheritage</a><a href="https://www.instagram.com/explore/tags/patialafood/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> #patialafood</a></div></div>
+        <div class="help-card"><h4>Nearby services (Maps)</h4><p>Open Google Maps for the nearest services.</p><div class="help-links">
+          <a href="https://www.google.com/maps/search/?api=1&query=hospital+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Hospitals</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=pharmacy+open+24+hours+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> 24h pharmacy</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=police+station+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Police stations</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=NGO+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> NGOs</a></div></div>
+        <div class="help-card"><h4>Add a help page</h4><p>Know a useful page? Save it here (stored on this device).</p>
+          <div class="inline-form"><input id="helpName" placeholder="Page name" aria-label="Page name" /><input id="helpUrl" placeholder="https://..." aria-label="Page link" /><button class="btn-sm" id="helpAdd"><i class="fa-solid fa-plus"></i> Add</button></div>
+          <div class="help-links" id="helpUserList" style="margin-top:.7rem;"></div></div>
+      </div>
+      <p class="help-note">Facebook &amp; Instagram buttons open search results — please check a page is active and genuine before relying on it. In an emergency call 112.</p>
+    </div>
+  </section>
+
+ 
+  <section id="food" class="section" aria-labelledby="food-heading">
+    <div class="section-header">
+      <h2 id="food-heading" data-i18n="food_title">Famous Food & Places</h2>
+      <p data-i18n="food_sub">Taste the royal flavors of Patiala</p>
+    </div>
+    <div class="food-grid">
+      <div class="food-card"><div class="food-emoji">🫓</div><h3>Amritsari Kulcha</h3><p>Crispy stuffed flatbread served with chole — a Punjabi breakfast staple.</p><div class="food-where"><strong>Try at:</strong> Biji da Dhaba, Lehal Chowk</div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Amritsari+Kulcha" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Amritsari+Kulcha" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a></div></div>
+      <div class="food-card"><div class="food-emoji">🍛</div><h3>Sarson da Saag & Makki di Roti</h3><p>The quintessential Punjabi dish — mustard greens with cornmeal flatbread and white butter.</p><div class="food-where"><strong>Try at:</strong> Any local dhaba in winter</div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Sarson+da+Saag+%26+Makki+di+Roti" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Sarson+da+Saag+%26+Makki+di+Roti" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a></div></div>
+      <div class="food-card"><div class="food-emoji">🍢</div><h3>Patiala Seekh Kebab</h3><p>Juicy minced meat kebabs on charcoal — a Mughlai-inspired Patiala delicacy.</p><div class="food-where"><strong>Try at:</strong> Sheesh Mahal Road eateries</div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Patiala+Seekh+Kebab" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Patiala+Seekh+Kebab" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a></div></div>
+      <div class="food-card"><div class="food-emoji">🧀</div><h3>Paneer Tikka</h3><p>Smoky marinated cottage cheese — Patiala's version is bold and generously spiced.</p><div class="food-where"><strong>Try at:</strong> Chawla's Restaurant</div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Paneer+Tikka" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Paneer+Tikka" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a></div></div>
+      <div class="food-card"><div class="food-emoji">🍮</div><h3>Pinni & Panjiri</h3><p>Traditional Punjabi sweets made from whole wheat, ghee, sugar and dry fruits.</p><div class="food-where"><strong>Try at:</strong> Old City sweet shops</div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Pinni+%26+Panjiri" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Pinni+%26+Panjiri" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a></div></div>
+      <div class="food-card"><div class="food-emoji">🥛</div><h3>Lassi</h3><p>Thick, creamy lassi served in huge clay pots — Patiala's most iconic drink.</p><div class="food-where"><strong>Try at:</strong> Gian Chand Lassi Wala, Adalat Bazaar</div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Lassi" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Lassi" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a></div></div>
+    </div>
+    <div class="restaurants-section">
+      <h3 class="sub-heading">Top Restaurants</h3>
+      <div class="restaurant-list">
+        <div class="rest-card"><i class="fa-solid fa-utensils" aria-hidden="true"></i><div><strong>Chawla's Restaurant</strong><span>Multi-cuisine · Near Sheesh Mahal</span></div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Chawla%27s+Restaurant" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Chawla%27s+Restaurant" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a><a class="ord-btn gmap" href="https://www.google.com/maps/search/?api=1&query=Chawla%27s+Restaurant+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Map</a></div></div>
+        <div class="rest-card"><i class="fa-solid fa-fire-burner" aria-hidden="true"></i><div><strong>Biji da Dhaba</strong><span>Pure Punjabi · Lehal Chowk</span></div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Biji+da+Dhaba" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Biji+da+Dhaba" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a><a class="ord-btn gmap" href="https://www.google.com/maps/search/?api=1&query=Biji+da+Dhaba+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Map</a></div></div>
+        <div class="rest-card"><i class="fa-solid fa-bowl-food" aria-hidden="true"></i><div><strong>Gian Chand Lassi Wala</strong><span>Lassi & Sweets · Adalat Bazaar</span></div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Gian+Chand+Lassi+Wala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Gian+Chand+Lassi+Wala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a><a class="ord-btn gmap" href="https://www.google.com/maps/search/?api=1&query=Gian+Chand+Lassi+Wala+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Map</a></div></div>
+        <div class="rest-card"><i class="fa-solid fa-star" aria-hidden="true"></i><div><strong>Hotel Noormahal Restaurant</strong><span>Fine Dining · Noormahal Palace</span></div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Hotel+Noormahal+Restaurant" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Hotel+Noormahal+Restaurant" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a><a class="ord-btn gmap" href="https://www.google.com/maps/search/?api=1&query=Hotel+Noormahal+Restaurant+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Map</a></div></div>
+        <div class="rest-card"><i class="fa-solid fa-leaf" aria-hidden="true"></i><div><strong>Pal Dhaba</strong><span>Vegetarian · Old City Area</span></div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Pal+Dhaba" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Pal+Dhaba" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a><a class="ord-btn gmap" href="https://www.google.com/maps/search/?api=1&query=Pal+Dhaba+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Map</a></div></div>
+        <div class="rest-card"><i class="fa-solid fa-drumstick-bite" aria-hidden="true"></i><div><strong>Kake da Hotel</strong><span>North Indian Thali · Main Market</span></div><div class="order-links"><a class="ord-btn swiggy" href="https://www.swiggy.com/search?query=Kake+da+Hotel" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-bag-shopping"></i> Swiggy</a><a class="ord-btn zomato" href="https://www.zomato.com/patiala/restaurants?q=Kake+da+Hotel" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-utensils"></i> Zomato</a><a class="ord-btn gmap" href="https://www.google.com/maps/search/?api=1&query=Kake+da+Hotel+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Map</a></div></div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="shopping" class="section section-alt" aria-labelledby="shopping-heading">
+    <div class="section-header">
+      <h2 id="shopping-heading" data-i18n="shopping_title">Shopping Guide</h2>
+      <p data-i18n="shopping_sub">Take home the best of Patiala's craft, culture & style</p>
+    </div>
+    <div class="shopping-categories">
+      <div class="shop-cat-card">
+        <img src="images/phulkari.jpg" alt="Phulkari Embroidery" class="shop-cat-img" loading="lazy" onerror="this.style.display='none'" />
+        <div class="shop-cat-icon">🌸</div>
+        <h3>Phulkari Embroidery</h3>
+        <p>Punjab's most iconic craft — vibrant floral needlework on dupattas, suits, and home furnishings. A must-buy from Patiala!</p>
+        <div class="shop-markets">
+          <strong>Where to buy:</strong>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Adalat+Bazaar+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Adalat Bazaar</a>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Lehal+Market+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Lehal Market</a>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Punjabi+Bagh+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Punjabi Bagh</a>
+        </div>
+        <div class="price-range"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i> ₹300 – ₹5,000</div>
+        <a href="https://maps.google.com/?q=Adalat+Bazaar+Patiala" target="_blank" rel="noopener noreferrer" class="btn-sm shop-link"><i class="fa-solid fa-map-location-dot"></i> Find on Map</a>
+      </div>
+      <div class="shop-cat-card">
+        <div class="shop-cat-icon">👗</div>
+        <h3>Patiala Salwar</h3>
+        <p>The world-famous pleated salwar style that originated in Patiala. Available in cotton, silk, and georgette in hundreds of colors.</p>
+        <div class="shop-markets">
+          <strong>Where to buy:</strong>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Adalat+Bazaar+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Adalat Bazaar</a>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=New+Lal+Bagh+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> New Lal Bagh</a>
+        </div>
+        <div class="price-range"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i> ₹200 – ₹3,000</div>
+      </div>
+      <div class="shop-cat-card">
+        <div class="shop-cat-icon">💍</div>
+        <h3>Jewelry & Ornaments</h3>
+        <p>Traditional Punjabi jewelry including kundan sets, gold-plated necklaces, jhumkas, and bangles crafted by skilled artisans.</p>
+        <div class="shop-markets">
+          <strong>Where to buy:</strong>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Saraf+Bazaar+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Saraf Bazaar</a>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Adalat+Bazaar+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Adalat Bazaar</a>
+        </div>
+        <div class="price-range"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i> ₹500 – ₹50,000+</div>
+      </div>
+      <div class="shop-cat-card">
+        <div class="shop-cat-icon">🎨</div>
+        <h3>Craft & Souvenirs</h3>
+        <p>Wooden handicrafts, pottery, miniature paintings, Punjabi juttis (traditional footwear), and keychains shaped like Patiala landmarks.</p>
+        <div class="shop-markets">
+          <strong>Where to buy:</strong>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Qila+Mubarak+shops+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Qila Mubarak shops</a>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Old+City+lanes+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Old City lanes</a>
+        </div>
+        <div class="price-range"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i> ₹50 – ₹2,000</div>
+      </div>
+      <div class="shop-cat-card">
+        <div class="shop-cat-icon">🍬</div>
+        <h3>Sweets & Dry Fruits</h3>
+        <p>Take home Patiala's famous pinni, gachak, rewri, and premium dry fruits from old city halwai shops — perfect gifts!</p>
+        <div class="shop-markets">
+          <strong>Where to buy:</strong>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Old+City+sweet+shops+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Old City sweet shops</a>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Lehal+Chowk+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Lehal Chowk</a>
+        </div>
+        <div class="price-range"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i> ₹100 – ₹1,500</div>
+      </div>
+      <div class="shop-cat-card">
+        <div class="shop-cat-icon">👟</div>
+        <h3>Punjabi Juttis</h3>
+        <p>Hand-stitched traditional Punjabi footwear with colorful thread and mirror work. Lightweight, stylish, and uniquely Punjabi.</p>
+        <div class="shop-markets">
+          <strong>Where to buy:</strong>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Adalat+Bazaar+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Adalat Bazaar</a>
+          <a class="market-tag" href="https://www.google.com/maps/search/?api=1&query=Sirhind+Gate+Market+Patiala" target="_blank" rel="noopener noreferrer" title="Open in Google Maps"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Sirhind Gate Market</a>
+        </div>
+        <div class="price-range"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i> ₹300 – ₹2,500</div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="festivals" class="section" aria-labelledby="festivals-heading">
+    <div class="section-header">
+      <h2 id="festivals-heading" data-i18n="festivals_title">Festivals & Events 2026</h2>
+      <p data-i18n="festivals_sub">Experience the spirit of Patiala through its celebrations</p>
+    </div>
+    <div class="festivals-grid">
+      <div class="festival-card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lohri_bonfire.jpg?width=640" alt="Lohri festival" class="fest-img" loading="lazy" onerror="this.style.display='none'" />
+        <div class="fest-date"><span class="fest-month">Jan</span><span class="fest-day">13</span></div>
+        <div class="fest-info"><h3>Lohri</h3><p>Harvest festival with bonfires, bhangra, and sweets like rewri and gachak.</p><span class="fest-tag">Cultural</span>
+        <button class="fest-sound-btn btn-sm" data-sound="lohri" title="Play Lohri sounds"><i class="fa-solid fa-volume-high"></i> Play Sounds</button></div>
+      </div>
+      <div class="festival-card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Holi_India.jpg?width=640" alt="Holi festival" class="fest-img" loading="lazy" onerror="this.style.display='none'" />
+        <div class="fest-date"><span class="fest-month">Mar</span><span class="fest-day">14</span></div>
+        <div class="fest-info"><h3>Holi</h3><p>Festival of colors celebrated across Patiala's streets with folk music and joy.</p><span class="fest-tag">Cultural</span>
+        <button class="fest-sound-btn btn-sm" data-sound="holi" title="Play Holi sounds"><i class="fa-solid fa-volume-high"></i> Play Sounds</button></div>
+      </div>
+      <div class="festival-card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Baisakhi-Celebrations.jpg?width=640" alt="Baisakhi festival" class="fest-img" loading="lazy" onerror="this.style.display='none'" />
+        <div class="fest-date"><span class="fest-month">Apr</span><span class="fest-day">13</span></div>
+        <div class="fest-info"><h3>Baisakhi</h3><p>Punjab's biggest harvest festival and the Sikh New Year — grand nagar kirtans and bhangra.</p><span class="fest-tag">Harvest</span>
+        <button class="fest-sound-btn btn-sm" data-sound="baisakhi" title="Play Baisakhi dhol sounds"><i class="fa-solid fa-volume-high"></i> Play Dhol</button></div>
+      </div>
+      <div class="festival-card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Navratri_Garba.jpg?width=640" alt="Navratri festival" class="fest-img" loading="lazy" onerror="this.style.display='none'" />
+        <div class="fest-date"><span class="fest-month">Oct</span><span class="fest-day">02</span></div>
+        <div class="fest-info"><h3>Navratri & Durga Puja</h3><p>Nine nights of devotion with dandiya nights and cultural performances.</p><span class="fest-tag">Spiritual</span>
+        <button class="fest-sound-btn btn-sm" data-sound="navratri" title="Play Navratri dandiya music"><i class="fa-solid fa-volume-high"></i> Play Music</button></div>
+      </div>
+      <div class="festival-card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Diwali_Fireworks_over_Bangalore.jpg?width=640" alt="Diwali fireworks" class="fest-img" loading="lazy" onerror="this.style.display='none'" />
+        <div class="fest-date"><span class="fest-month">Oct</span><span class="fest-day">20</span></div>
+        <div class="fest-info"><h3>Diwali</h3><p>Qila Mubarak illuminated, fireworks, and sweets — magical in Patiala!</p><span class="fest-tag">Cultural</span>
+        <button class="fest-sound-btn btn-sm" data-sound="diwali" title="Play Diwali crackers sound"><i class="fa-solid fa-volume-high"></i> Play Crackers</button></div>
+      </div>
+      <div class="festival-card">
+        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Golden_Temple_Amritsar_2012.jpg?width=640" alt="Guru Nanak Jayanti" class="fest-img" loading="lazy" onerror="this.style.display='none'" />
+        <div class="fest-date"><span class="fest-month">Nov</span><span class="fest-day">05</span></div>
+        <div class="fest-info"><h3>Guru Nanak Jayanti</h3><p>Massive nagar kirtans, city glows with lights — the most sacred day in Patiala.</p><span class="fest-tag">Sikh Heritage</span>
+        <button class="fest-sound-btn btn-sm" data-sound="gurunanak" title="Play shabad kirtan"><i class="fa-solid fa-volume-high"></i> Play Kirtan</button></div>
+      </div>
+    </div>
+  
+    <div class="events-block">
+      <div class="sub-section-header"><h3>📅 Happening in Patiala</h3><p>Latest event news (auto-updated) and where to find more</p></div>
+      <div class="event-links">
+        <a href="https://insider.in/patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Insider</a>
+        <a href="https://in.bookmyshow.com/explore/events-patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> BookMyShow</a>
+        <a href="https://allevents.in/patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> AllEvents</a>
+        <a href="https://www.google.com/search?q=Patiala+events+site:facebook.com/events" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Facebook Events</a>
+        <a href="https://www.google.com/search?q=Patiala+events+this+week+site:jagran.com+OR+site:bhaskar.com" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Jagran / Bhaskar</a>
+        <a href="https://www.google.com/search?q=Patiala+kirtan+OR+jagran+OR+pooja+OR+mela+this+week" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> Poojas &amp; gatherings</a>
+      </div>
+      <h4 class="sub-heading">Live event news</h4>
+      <div class="events-feed" id="eventsFeed"></div>
+      <h4 class="sub-heading" style="margin-top:2rem;">Community events</h4>
+      <p class="muted">Add a pooja, kirtan, mela or local function you know about (saved on this device).</p>
+      <div class="inline-form"><input id="evTitle" placeholder="Event name" aria-label="Event name" /><input id="evDate" type="date" aria-label="Event date" /><input id="evPlace" placeholder="Place" aria-label="Place" /><input id="evLink" placeholder="Link (optional)" aria-label="Link" /><button class="btn-sm" id="evAdd"><i class="fa-solid fa-plus"></i> Add</button></div>
+      <div class="events-user" id="evUserList"></div>
+    </div>
+  </section>
+
+  
+
+  
+  <section id="translator" class="section" aria-labelledby="translator-heading">
+    <div class="section-header">
+      <h2 id="translator-heading">Language Translator</h2>
+      <p>English · हिन्दी · ਪੰਜਾਬੀ — speak, translate and listen</p>
+    </div>
+    <div class="translator-wrap card">
+      <div class="trans-lang-row">
+        <select id="transFrom" aria-label="Translate from"></select>
+        <button class="btn-ghost" id="transSwap" aria-label="Swap languages"><i class="fa-solid fa-right-left"></i></button>
+        <select id="transTo" aria-label="Translate to"></select>
+      </div>
+      <div class="translator-boxes">
+        <div class="trans-box">
+          <label for="transInput">Type or speak</label>
+          <textarea id="transInput" placeholder="Type here or tap Speak..." aria-label="Text to translate"></textarea>
+          <div class="trans-tools"><button class="btn-sm" id="micBtn"><i class="fa-solid fa-microphone"></i> Speak</button><button class="btn-sm" id="speakInBtn"><i class="fa-solid fa-volume-high"></i> Listen</button></div>
+        </div>
+        <div class="trans-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right-long"></i></div>
+        <div class="trans-box">
+          <label for="transOutput">Translation</label>
+          <textarea id="transOutput" placeholder="Translation appears here..." readonly aria-label="Translation"></textarea>
+          <div class="trans-tools"><button class="btn-sm" id="speakPunjabiBtn"><i class="fa-solid fa-volume-high"></i> Listen</button><button class="btn-sm" id="copyTransBtn"><i class="fa-solid fa-copy"></i> Copy</button></div>
+        </div>
+      </div>
+      <div class="trans-opts">
+        <label><input type="checkbox" id="autoTranslate" checked /> Translate automatically after speaking</label>
+        <label><input type="checkbox" id="autoSpeak" /> Read the translation aloud</label>
+      </div>
+      <div class="translator-actions">
+        <button class="btn-primary" id="translateBtn"><i class="fa-solid fa-language"></i> Translate</button>
+        <button class="btn-ghost" id="clearTransBtn"><i class="fa-solid fa-rotate-left"></i> Clear</button>
+      </div>
+      <div id="transStatus" class="trans-status" role="status" aria-live="polite"></div>
+      <div class="phrase-book"><h4>Quick phrases — tap to translate</h4><div class="phrases-grid" id="phrasesGrid"></div></div>
+      <div class="phrase-book"><h4>Recent translations</h4><div class="trans-history" id="transHistory"></div></div>
+    </div>
+  </section>
+
+  <!-- ===== 13. CURRENCY CONVERTER ===== -->
+  <section id="currency" class="section section-alt" aria-labelledby="currency-heading">
+    <div class="section-header">
+      <h2 id="currency-heading" data-i18n="currency_title">Currency Converter</h2>
+      <p>Live exchange rates — convert your currency to Indian Rupees</p>
+    </div>
+    <div class="currency-wrap card">
+      <div class="currency-flag-display" id="currencyFlagDisplay">
+        <span id="currencyFlagEmoji" class="currency-flag-big">🇮🇳</span>
+        <span id="currencyFlagLabel">Select a currency to see its flag</span>
+      </div>
+      <div class="currency-form">
+        <div class="currency-input-group">
+          <label for="currencyAmount">Amount</label>
+          <input type="number" id="currencyAmount" value="1" min="0" aria-label="Amount to convert" />
+        </div>
+        <div class="currency-input-group">
+          <label for="fromCurrency">From Currency</label>
+          <select id="fromCurrency" aria-label="Convert from currency">
+            <option value="USD">🇺🇸 USD — US Dollar</option>
+            <option value="EUR">🇪🇺 EUR — Euro</option>
+            <option value="GBP">🇬🇧 GBP — British Pound</option>
+            <option value="AED">🇦🇪 AED — UAE Dirham</option>
+            <option value="CAD">🇨🇦 CAD — Canadian Dollar</option>
+            <option value="AUD">🇦🇺 AUD — Australian Dollar</option>
+            <option value="SGD">🇸🇬 SGD — Singapore Dollar</option>
+            <option value="JPY">🇯🇵 JPY — Japanese Yen</option>
+            <option value="CNY">🇨🇳 CNY — Chinese Yuan</option>
+            <option value="CHF">🇨🇭 CHF — Swiss Franc</option>
+            <option value="SAR">🇸🇦 SAR — Saudi Riyal</option>
+            <option value="NZD">🇳🇿 NZD — New Zealand Dollar</option>
+            <option value="MYR">🇲🇾 MYR — Malaysian Ringgit</option>
+            <option value="THB">🇹🇭 THB — Thai Baht</option>
+            <option value="KRW">🇰🇷 KRW — South Korean Won</option>
+            <option value="HKD">🇭🇰 HKD — Hong Kong Dollar</option>
+            <option value="ZAR">🇿🇦 ZAR — South African Rand</option>
+          </select>
+        </div>
+        <div class="currency-equals" aria-hidden="true">=</div>
+        <div class="currency-result" id="currencyResult" aria-live="polite">
+          <span id="resultValue">--</span>
+          <span class="result-label">Indian Rupees (₹ INR)</span>
+        </div>
+      </div>
+      <button class="btn-primary" id="convertCurrencyBtn"><i class="fa-solid fa-arrow-right-arrow-left" aria-hidden="true"></i> Convert</button>
+      <div id="currencyStatus" class="trans-status" role="status" aria-live="polite"></div>
+      <div class="quick-conversions" id="quickConversions"></div>
+    </div>
+  </section>
+
+  
+  <section id="transport" class="section" aria-labelledby="transport-heading">
+    <div class="section-header">
+      <h2 id="transport-heading" data-i18n="transport_title">Transport Facilities</h2>
+      <p data-i18n="transport_sub">Getting to and around Patiala</p>
+    </div>
+    <div class="transport-grid">
+      <div class="transport-card"><div class="trans-icon"><i class="fa-solid fa-train" aria-hidden="true"></i></div><h3>By Train</h3><p>Patiala Railway Station connects to Delhi, Ambala, Ludhiana, and Chandigarh with regular express trains.</p><a href="https://www.irctc.co.in" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-external-link" aria-hidden="true"></i> Book on IRCTC</a><a class="btn-sm trans-map-link" href="https://www.google.com/maps/search/?api=1&query=Patiala+Railway+Station" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Open in Maps</a></div>
+      <div class="transport-card"><div class="trans-icon"><i class="fa-solid fa-bus-simple" aria-hidden="true"></i></div><h3>By Bus (PRTC)</h3><p>Punjab Roadways operates frequent buses from Chandigarh, Delhi, and other Punjab cities. AC and non-AC options available.</p><a href="https://www.redbus.in" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-external-link" aria-hidden="true"></i> Book on RedBus</a><a class="btn-sm trans-map-link" href="https://www.google.com/maps/search/?api=1&query=Patiala+Bus+Stand" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Open in Maps</a></div>
+      <div class="transport-card"><div class="trans-icon"><i class="fa-solid fa-plane" aria-hidden="true"></i></div><h3>By Air</h3><p>Nearest airport: Chandigarh International (~65 km). Cabs and buses connect to Patiala in ~1.5 hours.</p><a href="https://www.makemytrip.com/flights/" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-external-link" aria-hidden="true"></i> Book Flights</a><a class="btn-sm trans-map-link" href="https://www.google.com/maps/search/?api=1&query=Chandigarh+International+Airport" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Open in Maps</a></div>
+      <div class="transport-card"><div class="trans-icon"><i class="fa-solid fa-car" aria-hidden="true"></i></div><h3>By Cab / Car</h3><p>NH-7 highway connects Patiala well. Ola and Uber operate in the city for local travel.</p><a href="https://www.olacabs.com" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-external-link" aria-hidden="true"></i> Book Ola</a><a class="btn-sm trans-map-link" href="https://www.google.com/maps/search/?api=1&query=Cab+stand+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Open in Maps</a></div>
+      <div class="transport-card"><div class="trans-icon"><i class="fa-solid fa-bicycle" aria-hidden="true"></i></div><h3>Auto / E-Rickshaw</h3><p>Within Patiala, autos and e-rickshaws are the most affordable way to explore the old city.</p><span class="btn-link no-link"><i class="fa-solid fa-info-circle" aria-hidden="true"></i> Available city-wide</span><a class="btn-sm trans-map-link" href="https://www.google.com/maps/search/?api=1&query=Auto+stand+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Open in Maps</a></div>
+      <div class="transport-card"><div class="trans-icon"><i class="fa-solid fa-motorcycle" aria-hidden="true"></i></div><h3>Bike Rental</h3><p>Rental bikes available near the main bus stand for independent exploration at daily rates.</p><a href="https://www.royalenfield.com/in/en/find-a-dealer/map.html" target="_blank" rel="noopener noreferrer" class="btn-link"><i class="fa-solid fa-external-link" aria-hidden="true"></i> Find Rentals</a><a class="btn-sm trans-map-link" href="https://www.google.com/maps/search/?api=1&query=Bike+rental+Patiala" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i> Open in Maps</a></div>
+    </div>
+  </section>
+
+ 
+  <section id="stay" class="section section-alt" aria-labelledby="stay-heading">
+    <div class="section-header">
+      <h2 id="stay-heading" data-i18n="stay_title">Places to Stay</h2>
+      <p data-i18n="stay_sub">Hotels, lodges & guesthouses in Patiala</p>
+    </div>
+    <div class="stay-filters card">
+      <div class="filter-row">
+        <div class="filter-group"><label for="stayQuery"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Search</label><input type="search" id="stayQuery" placeholder="Name, type or amenity (e.g. pool)" aria-label="Search hotels" /></div>
+        <div class="filter-group">
+          <label for="priceFilter"><i class="fa-solid fa-indian-rupee-sign" aria-hidden="true"></i> Max Price / Night (₹)</label>
+          <input type="range" id="priceFilter" min="500" max="10000" step="500" value="10000" aria-label="Maximum price per night" />
+          <span id="priceVal" aria-live="polite">₹10,000</span>
+        </div>
+        <div class="filter-group">
+          <label for="ratingFilter"><i class="fa-solid fa-star" aria-hidden="true"></i> Minimum Rating</label>
+          <select id="ratingFilter" aria-label="Minimum hotel rating">
+            <option value="0">All Ratings</option>
+            <option value="3">3★ & above</option>
+            <option value="4">4★ & above</option>
+            <option value="4.5">4.5★ & above</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="typeFilter"><i class="fa-solid fa-building" aria-hidden="true"></i> Type</label>
+          <select id="typeFilter" aria-label="Hotel type">
+            <option value="all">All Types</option>
+            <option value="hotel">Hotel</option>
+            <option value="lodge">Lodge</option>
+            <option value="guesthouse">Guesthouse</option>
+            <option value="palace">Heritage/Palace</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-actions">
+        <button class="btn-primary" id="applyFiltersBtn"><i class="fa-solid fa-filter" aria-hidden="true"></i> Apply Filters</button>
+        <button class="btn-ghost" id="resetFiltersBtn"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Reset</button>
+      </div>
+    </div>
+    <div class="stay-grid" id="stayGrid" aria-label="Hotel listings"></div>
+    <div id="noStayResults" class="no-results" style="display:none;" role="alert"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> No hotels match your filters.</div>
+  </section>
+
+ 
+  <section id="quiz" class="section" aria-labelledby="quiz-heading">
+    <div class="section-header">
+      <h2 id="quiz-heading" data-i18n="quiz_title">Quiz — How Well Do You Know Patiala?</h2>
+      <p data-i18n="quiz_sub">Test your knowledge of the Royal City!</p>
+    </div>
+    <div class="quiz-wrap card" id="quizWrap">
+      <div id="quizStart">
+        <div class="quiz-intro">
+          <div class="quiz-intro-icon">🧠</div>
+          <h3>Ready to test yourself?</h3>
+          <p>10 questions about Patiala's history, culture, food, and famous personalities.</p>
+          <button class="btn-primary" id="startQuizBtn"><i class="fa-solid fa-play" aria-hidden="true"></i> Start Quiz</button>
+        </div>
+      </div>
+      <div id="quizGame" style="display:none;">
+        <div class="quiz-header">
+          <div class="quiz-progress-wrap">
+            <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quizProgressFill"></div></div>
+            <span id="quizProgressText">Question 1 of 10</span>
+          </div>
+          <div class="quiz-score-display">Score: <strong id="quizScoreDisplay">0</strong></div>
+        </div>
+        <div class="quiz-question-card">
+          <p class="quiz-question" id="quizQuestion" aria-live="polite"></p>
+          <div class="quiz-options" id="quizOptions" role="group" aria-label="Answer options"></div>
+        </div>
+        <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+        <button class="btn-primary" id="nextQuizBtn" style="display:none;">Next Question <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+      </div>
+      <div id="quizResult" style="display:none;">
+        <div class="quiz-result-content">
+          <div class="quiz-result-icon" id="quizResultIcon"></div>
+          <h3 id="quizResultTitle"></h3>
+          <p id="quizResultMsg"></p>
+          <div class="quiz-final-score" id="quizFinalScore"></div>
+          <button class="btn-primary" id="retryQuizBtn"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Try Again</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="emergency" class="section section-alt" aria-labelledby="emergency-heading">
+    <div class="section-header">
+      <h2 id="emergency-heading" data-i18n="emergency_title">Emergency Contacts</h2>
+      <p data-i18n="emergency_sub">Important numbers to keep handy during your visit</p>
+    </div>
+    <div class="emergency-grid">
+      <a href="tel:112" class="emergency-card emergency-critical" aria-label="Call emergency number 112">
+        <div class="em-icon"><i class="fa-solid fa-phone-volume" aria-hidden="true"></i></div>
+        <div class="em-info"><h3>Emergency</h3><span class="em-number">112</span><p>All-in-one emergency helpline (Police, Fire, Ambulance)</p></div>
+      </a>
+      <a href="tel:100" class="emergency-card" aria-label="Call police at 100">
+        <div class="em-icon em-blue"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+        <div class="em-info"><h3>Police</h3><span class="em-number">100</span><p>Patiala Police Control Room</p></div>
+      </a>
+      <a href="tel:102" class="emergency-card" aria-label="Call ambulance at 102">
+        <div class="em-icon em-red"><i class="fa-solid fa-truck-medical" aria-hidden="true"></i></div>
+        <div class="em-info"><h3>Ambulance</h3><span class="em-number">102</span><p>Medical emergency & hospital transport</p></div>
+      </a>
+      <a href="tel:101" class="emergency-card" aria-label="Call fire brigade at 101">
+        <div class="em-icon em-orange"><i class="fa-solid fa-fire-extinguisher" aria-hidden="true"></i></div>
+        <div class="em-info"><h3>Fire Brigade</h3><span class="em-number">101</span><p>Fire & rescue services Patiala</p></div>
+      </a>
+      <a href="tel:1800111363" class="emergency-card" aria-label="Call tourist helpline">
+        <div class="em-icon em-green"><i class="fa-solid fa-person-walking-luggage" aria-hidden="true"></i></div>
+        <div class="em-info"><h3>Tourist Helpline</h3><span class="em-number">1800-111-363</span><p>Punjab Tourism toll-free helpline</p></div>
+      </a>
+      <a href="tel:0175-2200191" class="emergency-card" aria-label="Call Patiala district hospital">
+        <div class="em-icon em-purple"><i class="fa-solid fa-hospital" aria-hidden="true"></i></div>
+        <div class="em-info"><h3>Rajindra Hospital</h3><span class="em-number">0175-2200191</span><p>Main government hospital, Patiala</p></div>
+      </a>
+      <a href="tel:1091" class="emergency-card" aria-label="Call women helpline">
+        <div class="em-icon em-pink"><i class="fa-solid fa-venus" aria-hidden="true"></i></div>
+        <div class="em-info"><h3>Women Helpline</h3><span class="em-number">1091</span><p>Women in distress — 24/7 helpline</p></div>
+      </a>
+      <a href="tel:1098" class="emergency-card" aria-label="Call child helpline">
+        <div class="em-icon em-yellow"><i class="fa-solid fa-child" aria-hidden="true"></i></div>
+        <div class="em-info"><h3>Child Helpline</h3><span class="em-number">1098</span><p>CHILDLINE — children in need of care</p></div>
+      </a>
+    </div>
+    <div class="emergency-tip card">
+      <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+      <p><strong>Tip:</strong> Save these numbers on your phone before arriving in Patiala. The single emergency number <strong>112</strong> works across all situations and is available 24/7.</p>
+    </div>
+  </section>
+
+ 
+  <section id="qrcode" class="section" aria-labelledby="qr-heading">
+    <div class="section-header">
+      <h2 id="qr-heading" data-i18n="qr_title">Share This Website</h2>
+      <p data-i18n="qr_sub">Generate a QR code to share Patiala Tourism with friends & family</p>
+    </div>
+    <div class="qr-wrap card">
+      <div class="qr-form">
+        <label for="qrUrl">Website URL to share</label>
+        <input type="url" id="qrUrl" value="https://patialatourism.in" placeholder="Enter URL" aria-label="URL to generate QR code for" />
+        <button class="btn-primary" id="generateQRBtn"><i class="fa-solid fa-qrcode" aria-hidden="true"></i> Generate QR Code</button>
+      </div>
+      <div class="qr-display" id="qrDisplay" style="display:none;">
+        <div id="qrCodeContainer"></div>
+        <canvas id="qrCanvas" aria-label="QR Code" style="display:none;"></canvas>
+        <p class="qr-caption">Scan this QR code to visit Patiala Tourism website</p>
+        <button class="btn-ghost" id="downloadQRBtn"><i class="fa-solid fa-download" aria-hidden="true"></i> Download QR Code</button>
+      </div>
+      <div class="share-btns">
+        <h4>Or share directly:</h4>
+        <div class="share-row">
+          <a href="https://wa.me/?text=Check%20out%20this%20amazing%20Patiala%20Tourism%20guide!%20https://patialatourism.in" target="_blank" rel="noopener noreferrer" class="share-btn whatsapp" aria-label="Share on WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u=https://patialatourism.in" target="_blank" rel="noopener noreferrer" class="share-btn facebook" aria-label="Share on Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook</a>
+          <a href="https://twitter.com/intent/tweet?text=Explore%20Patiala%20-%20Royal%20City%20of%20Punjab!&url=https://patialatourism.in" target="_blank" rel="noopener noreferrer" class="share-btn twitter" aria-label="Share on Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i> Twitter</a>
+          <button class="share-btn copy-link" id="copyLinkBtn" aria-label="Copy website link"><i class="fa-solid fa-link" aria-hidden="true"></i> Copy Link</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="funfacts" class="section" aria-labelledby="funfacts-heading">
+    <div class="section-header">
+      <h2 id="funfacts-heading">Fun Facts About Patiala</h2>
+      <p>Surprising things you probably didn't know about the Royal City</p>
+    </div>
+    <div class="funfacts-wrap">
+      <div class="funfact-display card" id="funfactDisplay">
+        <div class="funfact-icon" id="funfactIcon">🏯</div>
+        <p class="funfact-text" id="funfactText">Click the button below to discover a fun fact about Patiala!</p>
+        <div class="funfact-category" id="funfactCategory"></div>
+      </div>
+      <div class="funfact-actions">
+        <button class="btn-primary" id="randomFactBtn"><i class="fa-solid fa-shuffle"></i> Surprise Me!</button>
+        <button class="btn-ghost" id="shareFunFactBtn"><i class="fa-solid fa-share-nodes"></i> Share Fact</button>
+      </div>
+      <div class="funfacts-grid" id="funfactsGrid"></div>
+    </div>
+  </section>
+
+ 
+  <section id="restaurantpicker" class="section section-alt" aria-labelledby="picker-heading">
+    <div class="section-header">
+      <h2 id="picker-heading">🍽️ Can't Decide Where to Eat?</h2>
+      <p>Spin the wheel and let fate pick your next Patiala dining experience!</p>
+    </div>
+    <div class="picker-wrap">
+      <div class="wheel-container">
+        <canvas id="wheelCanvas" width="380" height="380" aria-label="Restaurant picker wheel"></canvas>
+        <button class="spin-btn" id="spinBtn" aria-label="Spin the wheel">
+          <i class="fa-solid fa-play"></i>
+          <span>SPIN!</span>
+        </button>
+      </div>
+      <div class="picker-result card" id="pickerResult" style="display:none;">
+        <div class="result-emoji" id="resultEmoji"></div>
+        <h3 id="resultName"></h3>
+        <p id="resultDesc"></p>
+        <div class="result-tags" id="resultTags"></div>
+        <button class="btn-ghost" id="spinAgainBtn"><i class="fa-solid fa-rotate-right"></i> Spin Again</button>
+      </div>
+    </div>
+  </section>
+
+  
+  
+
+  
+  <section id="videos" class="section section-alt" aria-labelledby="videos-heading">
+    <div class="section-header">
+      <h2 id="videos-heading">▶️ Videos of Patiala</h2>
+      <p>Watch real footage of Patiala's landmarks, food, festivals & culture</p>
+    </div>
+    <div class="videos-filter" role="group" aria-label="Video category filter">
+      <button class="video-filter-btn active" data-vfilter="all">All</button>
+      <button class="video-filter-btn" data-vfilter="heritage">Heritage</button>
+      <button class="video-filter-btn" data-vfilter="food">Food</button>
+      <button class="video-filter-btn" data-vfilter="culture">Culture</button>
+      <button class="video-filter-btn" data-vfilter="travel">Travel Guide</button>
+    </div>
+    <div class="videos-grid" id="videosGrid">
+
+      
+      <div class="video-card" data-vcategory="heritage">
+        <div class="video-thumb-wrap"><a class="video-link" href="https://www.youtube.com/results?search_query=Qila+Mubarak+%E2%80%94+The+Blessed+Fort+Punjab" target="_blank" rel="noopener noreferrer" aria-label="Watch videos about Qila Mubarak — The Blessed Fort on YouTube"><i class="fa-brands fa-youtube"></i><strong>Watch on YouTube</strong><span>Qila Mubarak — The Blessed Fort</span></a></div>
+        <div class="video-info">
+          <span class="video-badge heritage">Heritage</span>
+          <h3>Qila Mubarak — The Blessed Fort</h3>
+          <p>A tour of the iconic Qila Mubarak complex in the heart of Patiala city.</p>
+        </div>
+      </div>
+
+      
+      <div class="video-card" data-vcategory="heritage">
+        <div class="video-thumb-wrap"><a class="video-link" href="https://www.youtube.com/results?search_query=Sheesh+Mahal+%E2%80%94+Palace+of+Mirrors+Punjab" target="_blank" rel="noopener noreferrer" aria-label="Watch videos about Sheesh Mahal — Palace of Mirrors on YouTube"><i class="fa-brands fa-youtube"></i><strong>Watch on YouTube</strong><span>Sheesh Mahal — Palace of Mirrors</span></a></div>
+        <div class="video-info">
+          <span class="video-badge heritage">Heritage</span>
+          <h3>Sheesh Mahal — Palace of Mirrors</h3>
+          <p>Exploring the stunning mirror palace and museum of Patiala's royal era.</p>
+        </div>
+      </div>
+
+      
+      <div class="video-card" data-vcategory="travel">
+        <div class="video-thumb-wrap"><a class="video-link" href="https://www.youtube.com/results?search_query=Complete+Patiala+City+Tour+2024" target="_blank" rel="noopener noreferrer" aria-label="Watch videos about Complete Patiala City Tour 2024 on YouTube"><i class="fa-brands fa-youtube"></i><strong>Watch on YouTube</strong><span>Complete Patiala City Tour 2024</span></a></div>
+        <div class="video-info">
+          <span class="video-badge travel">Travel Guide</span>
+          <h3>Complete Patiala City Tour 2024</h3>
+          <p>A vlogger's full guide to exploring Patiala in one day — must watch!</p>
+        </div>
+      </div>
+
+      
+      <div class="video-card" data-vcategory="food">
+        <div class="video-thumb-wrap"><a class="video-link" href="https://www.youtube.com/results?search_query=Patiala+Street+Food+Tour" target="_blank" rel="noopener noreferrer" aria-label="Watch videos about Patiala Street Food Tour on YouTube"><i class="fa-brands fa-youtube"></i><strong>Watch on YouTube</strong><span>Patiala Street Food Tour</span></a></div>
+        <div class="video-info">
+          <span class="video-badge food">Food</span>
+          <h3>Patiala Street Food Tour</h3>
+          <p>Famous lassi, kulcha, pinni and more — the ultimate Patiala food crawl.</p>
+        </div>
+      </div>
+
+      
+      <div class="video-card" data-vcategory="culture">
+        <div class="video-thumb-wrap"><a class="video-link" href="https://www.youtube.com/results?search_query=Baisakhi+Celebrations+in+Punjab" target="_blank" rel="noopener noreferrer" aria-label="Watch videos about Baisakhi Celebrations in Punjab on YouTube"><i class="fa-brands fa-youtube"></i><strong>Watch on YouTube</strong><span>Baisakhi Celebrations in Punjab</span></a></div>
+        <div class="video-info">
+          <span class="video-badge culture">Culture</span>
+          <h3>Baisakhi Celebrations in Punjab</h3>
+          <p>Vibrant Baisakhi celebrations with bhangra, nagar kirtans and festivities.</p>
+        </div>
+      </div>
+
+      
+      <div class="video-card" data-vcategory="culture">
+        <div class="video-thumb-wrap"><a class="video-link" href="https://www.youtube.com/results?search_query=Phulkari+%E2%80%94+Art+of+Punjab" target="_blank" rel="noopener noreferrer" aria-label="Watch videos about Phulkari — Art of Punjab on YouTube"><i class="fa-brands fa-youtube"></i><strong>Watch on YouTube</strong><span>Phulkari — Art of Punjab</span></a></div>
+        <div class="video-info">
+          <span class="video-badge culture">Culture</span>
+          <h3>Phulkari — Art of Punjab</h3>
+          <p>The story of Phulkari embroidery, Punjab's most iconic traditional craft.</p>
+        </div>
+      </div>
+
+      
+      <div class="video-card" data-vcategory="heritage">
+        <div class="video-thumb-wrap"><a class="video-link" href="https://www.youtube.com/results?search_query=Gurudwara+Dukh+Niwaran+Sahib+Punjab" target="_blank" rel="noopener noreferrer" aria-label="Watch videos about Gurudwara Dukh Niwaran Sahib on YouTube"><i class="fa-brands fa-youtube"></i><strong>Watch on YouTube</strong><span>Gurudwara Dukh Niwaran Sahib</span></a></div>
+        <div class="video-info">
+          <span class="video-badge heritage">Spiritual</span>
+          <h3>Gurudwara Dukh Niwaran Sahib</h3>
+          <p>The sacred Sikh shrine and its significance for pilgrims from across India.</p>
+        </div>
+      </div>
+
+      <!-- Sarson da Saag -->
+      <div class="video-card" data-vcategory="food">
+        <div class="video-thumb-wrap"><a class="video-link" href="https://www.youtube.com/results?search_query=Sarson+da+Saag+%26+Makki+di+Roti+Punjab" target="_blank" rel="noopener noreferrer" aria-label="Watch videos about Sarson da Saag &amp; Makki di Roti on YouTube"><i class="fa-brands fa-youtube"></i><strong>Watch on YouTube</strong><span>Sarson da Saag &amp; Makki di Roti</span></a></div>
+        <div class="video-info">
+          <span class="video-badge food">Food</span>
+          <h3>Sarson da Saag & Makki di Roti</h3>
+          <p>The iconic Punjabi winter dish — how it's made and where to eat it in Patiala.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+  
+
+  
+  <section id="wordofday" class="section" aria-labelledby="word-heading">
+    <div class="section-header">
+      <h2 id="word-heading">🔤 Punjabi Word of the Day</h2>
+      <p>Learn one new Punjabi word every day — impress the locals!</p>
+    </div>
+    <div class="word-wrap">
+      <div class="word-main card">
+        <div class="word-date" id="wordDate"></div>
+        <div class="word-punjabi" id="wordPunjabi"></div>
+        <div class="word-roman"  id="wordRoman"></div>
+        <div class="word-meaning" id="wordMeaning"></div>
+        <div class="word-example" id="wordExample"></div>
+        <div class="word-actions">
+          <button class="btn-primary" id="pronounceBtn"><i class="fa-solid fa-volume-high"></i> Pronounce</button>
+          <button class="btn-ghost"   id="shareWordBtn"><i class="fa-solid fa-share-nodes"></i> Share</button>
+          <button class="btn-ghost"   id="nextWordBtn"><i class="fa-solid fa-forward"></i> Next Word</button>
+        </div>
+      </div>
+      <div class="word-history card">
+        <h3>Previously Learned Words</h3>
+        <div class="word-history-list" id="wordHistoryList"></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="besttime" class="section" aria-labelledby="besttime-heading">
+    <div class="section-header">
+      <h2 id="besttime-heading">🗓️ Best Time to Visit Patiala</h2>
+      <p>Month-by-month guide to weather, events & what to expect</p>
+    </div>
+    <div class="besttime-overview">
+      <div class="season-badge peak">🌟 Peak Season: Oct – Mar</div>
+      <div class="season-badge good">✅ Good Season: Apr, Sep</div>
+      <div class="season-badge avoid">🌡️ Avoid: May – Aug (extreme heat)</div>
+    </div>
+    <!-- Month selector -->
+    <div class="month-selector-row">
+      <label for="monthSelect"><i class="fa-solid fa-calendar-days"></i> Select a Month:</label>
+      <select id="monthSelect" aria-label="Select month">
+        <option value="">— Choose a month —</option>
+        <option value="0">January</option>
+        <option value="1">February</option>
+        <option value="2">March</option>
+        <option value="3">April</option>
+        <option value="4">May</option>
+        <option value="5">June</option>
+        <option value="6">July</option>
+        <option value="7">August</option>
+        <option value="8">September</option>
+        <option value="9">October</option>
+        <option value="10">November</option>
+        <option value="11">December</option>
+      </select>
+      <button class="btn-ghost" id="showFullCalendarBtn"><i class="fa-solid fa-calendar"></i> Full Calendar</button>
+    </div>
+    <div id="selectedMonthDisplay" class="selected-month-display" style="display:none;"></div>
+    <div class="months-grid" id="monthsGrid" style="display:none;"></div>
+  </section>
+
+  <!-- ===== 27. DISTANCE CALCULATOR ===== -->
+  <section id="distance" class="section section-alt" aria-labelledby="distance-heading">
+    <div class="section-header">
+      <h2 id="distance-heading">📏 Distance Calculator</h2>
+      <p>How far is Patiala from your city? Find routes & travel time</p>
+    </div>
+    <div class="distance-wrap">
+      <div class="distance-cards" id="distanceCards"></div>
+      <div class="distance-custom card">
+        <h3><i class="fa-solid fa-location-crosshairs"></i> Custom Distance</h3>
+        <p>Select your starting city and we'll show you the best way to reach Patiala</p>
+        <div class="distance-form">
+          <select id="fromCity" aria-label="Select your city">
+            <option value="">— Select your city —</option>
+            <option value="delhi">New Delhi</option>
+            <option value="chandigarh">Chandigarh</option>
+            <option value="amritsar">Amritsar</option>
+            <option value="ludhiana">Ludhiana</option>
+            <option value="jalandhar">Jalandhar</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="bangalore">Bengaluru</option>
+            <option value="kolkata">Kolkata</option>
+            <option value="hyderabad">Hyderabad</option>
+            <option value="ahmedabad">Ahmedabad</option>
+          </select>
+          <button class="btn-primary" id="calcDistanceBtn"><i class="fa-solid fa-route"></i> Calculate</button>
+        </div>
+        <div class="distance-result" id="distanceResult" style="display:none;"></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="geolocate" class="section" aria-labelledby="geo-heading">
+    <div class="section-header">
+      <h2 id="geo-heading">📍 Find Nearest Attraction</h2>
+      <p>Share your location and we'll show which Patiala attraction is closest to you</p>
+    </div>
+    <div class="geo-wrap card">
+      <div class="geo-intro">
+        <div class="geo-icon">📡</div>
+        <h3>Where are you right now?</h3>
+        <p>Allow location access and we'll instantly find the nearest tourist spots, restaurants, and hotels from your current position.</p>
+        <button class="btn-primary" id="geoLocateBtn"><i class="fa-solid fa-location-dot"></i> Find My Location</button>
+      </div>
+      <div class="geo-results" id="geoResults" style="display:none;">
+        <div class="geo-status" id="geoStatus"></div>
+        <div class="geo-list" id="geoList"></div>
+      </div>
+    </div>
+  </section>
+
+  
+  
+
+  
+
+  
+  <section id="newsfeed" class="section" aria-labelledby="news-heading">
+    <div class="section-header">
+      <h2 id="news-heading">📰 Patiala News & Updates</h2>
+      <p>Fresh headlines from Google News — updated every time you open this page</p>
+    </div>
+    <div class="news-wrap">
+      <div class="news-categories" role="group" aria-label="News categories">
+        <button class="news-cat-btn active" data-ncat="all">All News</button>
+        <button class="news-cat-btn" data-ncat="tourism">Tourism</button>
+        <button class="news-cat-btn" data-ncat="culture">Culture</button>
+        <button class="news-cat-btn" data-ncat="sports">Sports</button>
+        <button class="news-cat-btn" data-ncat="development">Development</button>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <div class="news-loading"><i class="fa-solid fa-spinner fa-spin"></i> Loading latest Patiala news...</div>
+      </div>
+      <button class="btn-ghost" id="loadMoreNews" style="margin:1.5rem auto;display:flex;"><i class="fa-solid fa-plus"></i> Load More News</button>
+    </div>
+  </section>
+
+  
+  <footer id="footer" role="contentinfo">
+    <div class="footer-content">
+      <div class="footer-brand"><span class="brand-icon" aria-hidden="true">🏯</span><span>Patiala Tourism</span></div>
+      <p class="footer-tagline">Made with ❤️ for travellers who seek the royal experience</p>
+      <p class="footer-note">All information is provided for tourism purposes. Prices and timings may vary — please verify before visiting.</p>
+      <div class="footer-contact">
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> <strong>Email:</strong> <a href="mailto:iamCHERISH2004@gmail.com">iamCHERISH2004@gmail.com</a></li>
+          <li><i class="fa-brands fa-github" aria-hidden="true"></i> <strong>GitHub:</strong> <a href="https://github.com/Cherish684" target="_blank" rel="noopener noreferrer">github.com/Cherish684</a></li>
+          <li><i class="fa-brands fa-linkedin" aria-hidden="true"></i> <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/cherish-99a28335a" target="_blank" rel="noopener noreferrer">linkedin.com/in/cherish-99a28335a</a></li>
+        </ul>
+      </div>
+      <p class="footer-copy">© 2026 Patiala Tourism Guide. Free to use.</p>
+    </div>
+  </footer>
+
+  
+  <!-- ===== AI CHATBOT ===== -->
+  <button id="aiFab" class="ai-fab" aria-label="Open AI guide" title="Ask the AI guide">🤖</button>
+  <div id="aiPanel" class="ai-panel" role="dialog" aria-label="Patiala AI guide">
+    <div class="ai-head"><span>🤖</span><strong>Patiala AI Guide</strong><button id="aiClear" title="New chat" aria-label="New chat"><i class="fa-solid fa-rotate-right"></i></button><button id="aiClose" aria-label="Close chat"><i class="fa-solid fa-xmark"></i></button></div>
+    <div id="aiMsgs" aria-live="polite"></div>
+    <div id="aiChips"><button class="ai-chip">Plan a 1-day trip</button><button class="ai-chip">Best food to try?</button><button class="ai-chip">What to buy in Patiala?</button><button class="ai-chip">How to reach from Delhi?</button></div>
+    <div class="ai-input"><input id="aiInput" placeholder="Ask about Patiala..." aria-label="Your question" maxlength="500" /><button class="btn-sm" id="aiSend" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <!-- QR Code library (free, MIT license) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+  
+  <script src="script.js"></script>
+</body>
+</html>
