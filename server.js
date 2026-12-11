@@ -6,7 +6,7 @@ const app = express();
 app.use(express.json({ limit: '20kb' }));
 
 const GROQ_KEY = process.env.GROQ_API_KEY;                       // set in Render → Environment
-const MODEL = process.env.GROQ_MODEL || 'llama-3.3-70b-versatile';
+const MODEL = process.env.GROQ_MODEL || 'openai/gpt-oss-20b';
 
 // ---- tiny per-IP rate limit (20 requests / minute) ----
 const hits = new Map();
