@@ -1005,6 +1005,7 @@ document.getElementById('retryQuizBtn').addEventListener('click',()=>{
   const qrContainer  = document.getElementById('qrCodeContainer');
   const urlInput     = document.getElementById('qrUrl');
   if (!generateBtn) return;
+  let quiet = false;
 
   generateBtn.addEventListener('click', () => {
     const url = urlInput.value.trim();
@@ -1026,7 +1027,7 @@ document.getElementById('retryQuizBtn').addEventListener('click',()=>{
           correctLevel: QRCode.CorrectLevel.H,
         });
         qrDisplay.style.display = 'block';
-        showToast('✅ QR Code generated!', 'success');
+        if (!quiet) showToast('✅ QR Code generated!', 'success');
       } else {
         // Fallback: generate via QR server API
         const img = document.createElement('img');
@@ -1038,15 +1039,29 @@ document.getElementById('retryQuizBtn').addEventListener('click',()=>{
         img.style.margin = '0 auto';
         qrContainer.appendChild(img);
         qrDisplay.style.display = 'block';
-        showToast('✅ QR Code generated!', 'success');
+        if (!quiet) showToast('✅ QR Code generated!', 'success');
       }
     } catch(err) {
       // Always-working fallback
       qrContainer.innerHTML = `<img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=${encodeURIComponent(url)}" alt="QR Code" style="display:block;margin:0 auto;border-radius:8px;border:4px solid var(--gold);" />`;
       qrDisplay.style.display = 'block';
-      showToast('✅ QR Code generated!', 'success');
+      if (!quiet) showToast('✅ QR Code generated!', 'success');
     }
   });
+
+  // Copy Link button
+  const copyBtn = document.getElementById('copyLinkBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      const link = urlInput.value.trim() || location.origin;
+      navigator.clipboard.writeText(link)
+        .then(() => showToast('🔗 Link copied!', 'success', 2000))
+        .catch(() => showToast('Could not copy — please copy the link manually', 'warning'));
+    });
+  }
+
+  // Show the QR code for the live site right away (no toast)
+  quiet = true; generateBtn.click(); quiet = false;
 
   if (downloadBtn) {
     downloadBtn.addEventListener('click', () => {
