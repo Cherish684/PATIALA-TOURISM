@@ -2398,3 +2398,22 @@ body.in-group .section.is-open, body.in-group .section-alt.is-open { min-height:
 @media (max-width: 380px) {
   .hero-content-top .hero-btn { padding: .55rem .9rem; font-size: .8rem; }
 }
+
+/* ===== Hero text always white (dark mode was turning it dark brown) ===== */
+.hero-title { color: #fff; }
+.hero-sub { color: rgba(255,255,255,0.92); text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+.hero-tagline { text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+.hero-btn, .hero-btn-outline { color: #fff; }
+
+/* ===== Desktop / tablet hero: taller, text on the left so it stays off the faces ===== */
+@media (min-width: 601px) {
+  #hero { min-height: 580px; justify-content: flex-start; }
+  .hero-content-top { margin-left: clamp(1.5rem, 5vw, 5rem); padding: 1rem 0; max-width: min(620px, 45vw); }
+  .hero-content-top .hero-title { font-size: clamp(2.6rem, 5vw, 4.4rem); }
+  .hero-content-top .hero-sub { margin-bottom: 1.6rem; }
+  .hero-video-overlay {
+    background:
+      linear-gradient(to right, rgba(0,0,0,0.60) 0%, rgba(0,0,0,0.30) 40%, rgba(0,0,0,0) 65%),
+      linear-gradient(to bottom, rgba(0,0,0,0.12) 0%, rgba(0,0,0,0.18) 45%, rgba(0,0,0,0.60) 100%);
+  }
+}
